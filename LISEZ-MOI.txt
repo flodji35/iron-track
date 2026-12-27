@@ -1,0 +1,19 @@
+IRON TRACK — prototype mobile de suivi musculation
+
+CONTENU
+- index.html : application
+- manifest.webmanifest + icônes : installation PWA
+- sw.js : cache hors-ligne
+
+IMPORTANT
+Les données sont enregistrées localement dans le navigateur de cet iPhone (localStorage).
+Elles ne sont pas synchronisées entre appareils et peuvent être perdues si les données du site sont effacées.
+Cette version est un prototype fonctionnel, pas une application publiée sur l'App Store.
+
+INSTALLATION SUR IPHONE
+1. Héberger le contenu de ce dossier sur une adresse HTTPS (par exemple GitHub Pages ou un hébergeur web).
+2. Ouvrir cette adresse dans Safari sur l'iPhone.
+3. Toucher Partager, puis Sur l'écran d'accueil, puis Ajouter.
+4. Lancer IRON TRACK depuis l'écran d'accueil.
+
+La fonction d'installation PWA nécessite HTTPS. Ouvrir simplement le fichier HTML ne suffit pas pour l'installation hors ligne.
